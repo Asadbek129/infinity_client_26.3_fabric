@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "infinityclient",
+  "version": "1.0.0",
+  "name": "Infinity Client",
+  "description": "Infinity Client: glass dizaynli bosh menyu.",
+  "authors": ["Infinity"],
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.infinity.client.InfinityClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.0",
+    "minecraft": ">=26.3-",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
